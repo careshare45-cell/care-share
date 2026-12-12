@@ -1,0 +1,11 @@
+{
+  "name": "Care & Share",
+  "short_name": "CareShare",
+  "description": "Care, share and spread kindness around the world.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5faf6",
+  "theme_color": "#16834b",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
