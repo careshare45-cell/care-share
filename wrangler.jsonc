@@ -1,9 +1,1 @@
-{
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "misty-night-5761",
-  "compatibility_date": "2026-12-13",
-  "assets": {
-    "directory": ".",
-    "binding": "ASSETS"
-  }
-}
+k"main": "worker.js",
